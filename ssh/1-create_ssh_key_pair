@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Create an RSA key pair with a 4096-bit key and betty passphrase
+ssh-keygen -t rsa -b 4096 -f school -N "betty"
