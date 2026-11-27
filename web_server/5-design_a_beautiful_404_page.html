@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #0b132b;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+        }
+
+        .number {
+            font-size: 150px;
+            font-weight: bold;
+            line-height: 1;
+            color: #5bc0be;
+            letter-spacing: 10px;
+        }
+
+        .planet {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #3a506b;
+            margin: -10px auto 30px;
+            position: relative;
+            box-shadow: 0 0 40px rgba(91, 192, 190, 0.4);
+        }
+
+        .planet::before {
+            content: "";
+            position: absolute;
+            width: 160px;
+            height: 35px;
+            border: 4px solid #5bc0be;
+            border-radius: 50%;
+            top: 42px;
+            left: -20px;
+            transform: rotate(-15deg);
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #b8c4ce;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #5bc0be;
+            color: #0b132b;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        .message {
+            margin-top: 35px;
+            font-size: 14px;
+            color: #748cab;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="number">404</div>
+
+        <div class="planet"></div>
+
+        <h1>Oops! You are lost in space.</h1>
+
+        <p>
+            The page you are looking for has disappeared into another galaxy.
+            Don't worry, we can take you back home.
+        </p>
+
+        <a href="/" class="button">Take Me Home</a>
+
+        <div class="message">Ceci n'est pas une page</div>
+    </div>
+</body>
+</html>
