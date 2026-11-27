@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Configures Nginx to add the X-Served-By header
+# Configures Nginx to return the server hostname in X-Served-By
 
-sed -i '/listen 80 default_server;/a\    add_header X-Served-By $hostname always;' /etc/nginx/sites-enabled/default
+echo 'add_header X-Served-By $hostname always;' > /etc/nginx/conf.d/served-by.conf
 
+nginx -t
 service nginx restart
